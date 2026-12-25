@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CREATOR HUB PRO</title><link rel="stylesheet" href="/style.css"></head>
+<body><canvas id="scratch"></canvas><header><b>⚡ CREATOR<span>HUB PRO</span></b><button id="adminBtn" class="ghost">Admin Login</button></header>
+<main><section class="hero"><small>ALL YOUR CREATIVE TOOLS IN ONE PLACE</small><h1>Apna Creator<br><em>Tool Hub.</em></h1><p>Prompts, scripts, images, voiceover aur ZIP skills — sab ek jagah.</p></section>
+<div id="paused" class="paused hidden">⏸️ Website abhi Admin ne temporarily pause ki hai. Kripya baad mein aayein.</div>
+<section id="site"><div class="section"><h2>📂 Categories</h2><span id="count"></span></div><div id="categories" class="grid"></div></section>
+<section id="adminPanel" class="panel hidden"><div class="section"><h2>Admin Control Panel</h2><button id="logout" class="ghost">Logout</button></div>
+<div class="controls"><button id="pauseBtn" class="primary">Pause Website</button><span class="muted">Pause/Resume control sirf Admin ke liye hai.</span></div>
+<h3>New Category</h3><div class="inline"><input id="catName" placeholder="Category name"><input id="catIcon" placeholder="Icon" value="✨"><input id="catDesc" placeholder="Short description"><button id="createCat" class="primary">Add</button></div>
+<p class="muted">Files upload karne ya notes edit karne ke liye category card ke Admin controls use karein.</p></section>
+</main><footer>CREATOR HUB PRO</footer>
+<div id="loginModal" class="modal hidden"><form id="loginForm" class="dialog"><button type="button" id="closeModal" class="close">✕</button><h2>Admin Login</h2><input id="username" autocomplete="username" placeholder="Username" required><input id="password" type="password" autocomplete="current-password" placeholder="Password" required><button class="primary">Login</button><p id="loginError" class="error"></p></form></div>
+<script src="/app.js"></script></body></html>
