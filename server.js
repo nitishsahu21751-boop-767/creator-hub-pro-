@@ -147,5 +147,5 @@ app.get("/files/:id", (req, res) => {
     res.download(path.join(UPLOAD_DIR, row.stored_name), row.original_name);
   });
 });
-app.get("*", (req, res) => res.sendFile(path.join(__dirname, "public", "index.html")));
+app.get("*", (req, res) => res.sendFile(path.join(__dirname, "Public", "index.html")));
 app.listen(PORT, () => console.log(`Creator Hub running on port ${PORT}`));
